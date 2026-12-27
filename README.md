@@ -3,15 +3,13 @@
   <img src="background-image.gif" width="100%" alt="Curious Prio" />
 </p>
 
-<h2>Hey, I'm Curious Prio 👋</h2>
-
 <p style="line-height:0;">
   <a href="https://github.com/curious-prio"><img src="https://img.shields.io/badge/Curious-FBFAFB?style=for-the-badge&logoColor=black&labelColor=FBFAFB&color=FBFAFB" /></a>
   <a href="https://github.com/curious-prio"><img src="https://img.shields.io/badge/Creative-FBFAFB?style=for-the-badge&logoColor=black&labelColor=FBFAFB&color=FBFAFB" /></a>
   <a href="https://github.com/curious-prio"><img src="https://img.shields.io/badge/Capable-FBFAFB?style=for-the-badge&logoColor=black&labelColor=FBFAFB&color=FBFAFB" /></a>
 </p>
 
----
+<h2>Hi there <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" alt="Waving Hand" width="25" height="25" />, I'm Curious Prio</h2>
 
 ### A little about me
 
@@ -28,6 +26,6 @@
 
 ---
 
-<p align="center">
+<p>
   <i>"Too curious to stop asking why."</i>
 </p>
