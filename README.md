@@ -5,8 +5,10 @@
 
 <h2>Hey, I'm Curious Prio 👋</h2>
 
-<p>
-  Curious mind, always exploring and learning something new.
+<p style="line-height:0;">
+  <a href="https://github.com/curious-prio"><img src="https://img.shields.io/badge/Curious-FBFAFB?style=for-the-badge&logoColor=black&labelColor=FBFAFB&color=FBFAFB" /></a>
+  <a href="https://github.com/curious-prio"><img src="https://img.shields.io/badge/Creative-FBFAFB?style=for-the-badge&logoColor=black&labelColor=FBFAFB&color=FBFAFB" /></a>
+  <a href="https://github.com/curious-prio"><img src="https://img.shields.io/badge/Capable-FBFAFB?style=for-the-badge&logoColor=black&labelColor=FBFAFB&color=FBFAFB" /></a>
 </p>
 
 ---
