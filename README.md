@@ -1,16 +1,18 @@
-## Hi there 👋
 
-<!--
-**curious-prio/curious-prio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="curious-prio-mascot.gif" width="180" alt="Curious Prio" />
+</p>
 
-Here are some ideas to get you started:
+<h2 align="center">curious-prio</h2>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  Curious about everything. Always learning something new.
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,html,css,js,git,github" height="32" />
+</p>
+
+<p align="center">
+  <i>Explore. Experiment. Repeat.</i>
+</p>
